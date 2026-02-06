@@ -1,0 +1,23 @@
+:root{
+  --card-radius: 18px;
+}
+body{
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(13,110,253,.20), transparent),
+              radial-gradient(1200px 600px at 90% 0%, rgba(25,135,84,.15), transparent),
+              #f6f8fb;
+}
+.hero{
+  background: linear-gradient(135deg, rgba(13,110,253,.95), rgba(111,66,193,.92));
+  border-radius: var(--card-radius);
+  color: #fff;
+}
+.card{
+  border-radius: var(--card-radius);
+}
+.badge-soft{
+  background: rgba(13,110,253,.10);
+  color: #0d6efd;
+}
+.table thead th{
+  background: rgba(13,110,253,.06);
+}
